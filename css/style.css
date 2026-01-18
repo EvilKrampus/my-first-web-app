@@ -1,0 +1,126 @@
+/* ========= BASE ========= */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+/* ========= LAYOUT ========= */
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 10px;
+}
+
+/* ========= TYPOGRAPHY ========= */
+h1 {
+  margin-top: 0;
+  color: #2c3e50;
+  text-align: center;
+  font-size: 36px;
+}
+
+p {
+  margin: 10px 0;
+  color: #555;
+  font-size: 18px;
+  text-align: center;
+}
+
+/* ========= BUTTONS ========= */
+button {
+  display: block;
+  margin: 20px auto 0;
+  padding: 12px 25px;
+  font-size: 16px;
+  background-color: #3498db;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #2980b9;
+}
+
+/* ========= FORM ========= */
+input {
+  display: block;
+  width: 70%;
+  padding: 10px;
+  margin: 20px auto 0;
+}
+
+/* ========= LIST ========= */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #eee;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+/* ========= MOBILE ========= */
+@media (max-width: 600px) {
+
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 28px;
+  }
+
+  p {
+    font-size: 16px;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+}
+/* ========= ADAPTIVE ========= */
+@media (max-width: 600px) {
+
+  .container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  button {
+    width: 100%;
+  }
+
+  li {
+    font-size: 16px;
+  }
+}
